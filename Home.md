@@ -7,9 +7,9 @@ Please familiarize yourself with the [Quick Start](https://gohugo.io/getting-sta
 ## Building the Mechanism
 Building this is pretty straight forward (_after many fumbles..._). 
 1. Make sure to always create a branch from master.
-2. Do Not delete the **gh-pages** branch. The **gh-pages** branch is needed to **publish** the site. 
+2. Do **NOT** delete the **gh-pages** branch. The **gh-pages** branch is needed to **publish** the site. 
 3. Add the (_your_) repo to your CI platform. In our case, we are using [Drone](https://drone.io/).
-4. In [Terraform](https://www.terraform.io/) create file and add a [CNAME](https://www.terraform.io/docs/providers/aws/r/route53_record.html) record. FYI, a [CNAME file](https://gohugo.io/hosting-and-deployment/hosting-on-github/#use-a-custom-domain) is needed at the root in the **gh-pages** branch. Note that the **publish_to_ghpages.sh** CNAME will need to be changed for your respected blog.
+4. In [Terraform](https://www.terraform.io/) create a file and add a [CNAME](https://www.terraform.io/docs/providers/aws/r/route53_record.html) record. FYI, a [CNAME file](https://gohugo.io/hosting-and-deployment/hosting-on-github/#use-a-custom-domain) is needed at the root in the **gh-pages** branch. Note that the **publish_to_ghpages.sh** CNAME will need to be changed for your respected blog.
 
 ## Conclusion
-To sum up, I hope this short wiki is helpful on how we built our blog at [Terminus](https://terminus.com/). This blog is built to showcase all the cool things we are doing at Terminus. Or, just to vent. Nonetheless, it is a place where we share our ideas and a place to help the community. 
+To sum up, I hope this short wiki is helpful on how we built our blog at [Terminus](https://terminus.com/). This blog is built to showcase all the cool things we are doing at Terminus. Or, just to vent. Nonetheless, it is a place where we share our ideas and help the community. 
