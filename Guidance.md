@@ -1,5 +1,5 @@
 # Introduction
-This section will give you some details to help you start your blog. The contents of the blog is written in markdown and then rendered html. When you start your blog you will notice the Front Matter default to title, date, and draft. This is metadata about your blog. Additionally, you can tag your blog as well. 
+This section will give you some details to help you start your blog. The contents of the blog is written in markdown and then is rendered output is html. When you start your blog you will notice the Front Matter default to title, date, and draft. This is metadata about your blog. Additionally, you can tag your blog as well. 
 
 ## Procedure
 At the root of your blog perform an `ls` in the terminal and there should be: 
