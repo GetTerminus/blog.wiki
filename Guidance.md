@@ -23,3 +23,8 @@ email: "chue.her@terminus.com"
 tags = ["go", "sli", "slo"]
 +++
 ```
+
+Now, you can run the command `hugo server -D`, go to your localhost and you will notice the Title, Author, Email, and the tags you have entered. 
+
+## Conclusion
+To sum up, I hope this guidance will help you on your journey to blog efficiently using the predefined keys correctly for the Front Matter. Have fun blogging!
